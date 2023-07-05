@@ -1,1 +1,0 @@
-![WorldChronologyMap](assets/WorldChronologyMap.svg)
