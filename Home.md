@@ -1,10 +1,6 @@
 - [[世界観]]
 - [[年表]]
 
-x.Memo
-------
-
-* 新世紀：ND(novus Domini) ← AD(anno Domini) ← BC(Before Christ)
 
 0.Reference
 -----------
