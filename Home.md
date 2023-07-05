@@ -16,7 +16,7 @@ x.Memo
 3.Detail of worldview
 ---------------------
 
-- [World_Chronology_map.svg](./assets/World_Chronology_map.svg)
+- [[WorldChronologyMap]]
 
 * 地図・世界情勢：
 * 気候・汚染状況：
