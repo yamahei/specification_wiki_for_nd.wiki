@@ -1,15 +1,15 @@
-西暦紀元
---------
-
-### BC
+BC
+--
 
 * Before Christ
 
-### AD
+AD
+--
 
 * anno Domini
 
-### ND
+ND
+--
 
 * novus Domini
 * 204x施行（ND204）

@@ -1,0 +1,15 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    github-markdown (0.6.9)
+    rexml (3.2.5)
+
+PLATFORMS
+  x64-mingw32
+
+DEPENDENCIES
+  github-markdown (~> 0.6.9)
+  rexml (~> 3.2, >= 3.2.4)
+
+BUNDLED WITH
+   2.2.31

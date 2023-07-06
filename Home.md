@@ -1,6 +1,16 @@
 - [[世界観]]
 - [[年表]]
 
+1.Build dictionary
+------------------
+
+```sh
+TARGET_DIR=$(pwd)
+cd bin/dic
+bundle install
+bundle exec ruby makedic.rb --dir=$TARGET_DIR
+cd -
+```
 
 0.Reference
 -----------
@@ -19,7 +29,6 @@
 * [鉱産資源](https://chitonitose.com/geo/geo_lessons_mineral_resources.html)
 * [「鉱物資源」カテゴリの統計データ一覧](https://www.globalnote.jp/category/9/76/77/)
 * [ダイアグラムの作成](https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
-
 ```mermaid
 graph TD;
     A-->B;
@@ -27,3 +36,4 @@ graph TD;
     B-->D;
     C-->D;
 ```
+* [手もとでGFMファイルをHTMLファイルに変換する簡単なRubyスクリプトgfm2html.rb](https://gist.github.com/akkijp/16ab46d42e86f0034efe)
