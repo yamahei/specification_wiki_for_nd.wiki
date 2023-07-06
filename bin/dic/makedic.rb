@@ -53,7 +53,7 @@ def make_dictionary_file(path, results)
             f.puts "|----|--------|"
             f.puts "|#{word}|`[[#{word}]]`|"
             children.each{|child|
-                f.puts "|#{child}|`[[#{child}|#{word}\##{child}]]`|"
+                f.puts "|#{child}|`[[#{child}\\|#{word}\##{child}]]`|"
             }
             f.puts
         }
