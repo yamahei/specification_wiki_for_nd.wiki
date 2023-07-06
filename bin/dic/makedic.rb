@@ -47,8 +47,8 @@ def make_dictionary_file(path, results)
         results.each{|result|
             word = result[:main_word]
             children = result[:child_words]
-            f.puts
             f.puts "* [[#{word}]]"
+            f.puts
             f.puts "|Word|Markdown|"
             f.puts "|----|--------|"
             f.puts "|#{word}|`[[#{word}]]`|"
