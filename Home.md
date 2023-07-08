@@ -2,10 +2,9 @@
 - [[年表]]
 
 世界観
-======
+------
 
-Overview
---------
+### 概況
 
 * 地図・世界情勢：
   * [[世界戦争（地図）]]
@@ -32,8 +31,7 @@ Overview
 |貨幣|土地からの収税|貢献ポイント（スコア）<br/>物々交換（闇市）|基本なし<br/>カード（出費用）|
 
 
-Prototype
-------------
+### Prototype
 
 https://github.com/yamahei/book__stairway_for_disappointed_engineer/blob/main/World_view_for_cover_illustration.md
 ```
@@ -58,10 +56,9 @@ https://github.com/yamahei/book__stairway_for_disappointed_engineer/blob/main/Wo
 ```
 
 Tool & Information
-==================
-
-Build dictionary
 ------------------
+
+### Build dictionary
 
 ```sh
 TARGET_DIR=$(pwd)
@@ -71,8 +68,7 @@ bundle exec ruby makedic.rb --dir=$TARGET_DIR
 cd -
 ```
 
-Reference
------------
+### Reference
 
 * [プロが語る「初稿のプロットや設定資料を作る前にもう一工程あると作品は洗練される」 - Togetter](https://togetter.com/li/2042788)
   * 年表作成→舞台（時代）決定→コンセプト、プロット作成
@@ -96,3 +92,5 @@ graph TD;
     C-->D;
 ```
 * [手もとでGFMファイルをHTMLファイルに変換する簡単なRubyスクリプトgfm2html.rb](https://gist.github.com/akkijp/16ab46d42e86f0034efe)
+* [部隊の単位](https://ja.wikipedia.org/wiki/軍隊の編制#部隊の単位)
+* [放射線による健康影響等に関する統一的な基礎資料#3](https://j-valve.or.jp/environment/env-info/c140124-1.html)
