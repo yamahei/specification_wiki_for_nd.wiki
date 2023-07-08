@@ -33,7 +33,8 @@ def get_headings(path)
     html = force_close_tag(html, :br)
     doc = REXML::Document.new(html)
     headings = []
-    xpathes = ["//h1", "//h2", "//h3", "//h4", "//h5", "//h6"]
+    # xpathes = ["//h1", "//h2", "//h3", "//h4", "//h5", "//h6"]
+    xpathes = ["//h1|//h2|//h3|//h4|//h5|//h6"]
     xpathes.each{|xpath|
         doc.get_elements(xpath).each{
             |e| headings << e.text
