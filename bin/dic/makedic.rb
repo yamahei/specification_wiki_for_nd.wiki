@@ -40,6 +40,11 @@ def get_headings(path)
             |e| headings << e.text
         }
     }
+    # headings.sort!{|a, b|
+    #     # REXML seems to not implements XML node object.
+    #     FOLLOW = DOCUMENT_POSITION_FOLLOWING
+    #     a.compareDocumentPosition(b) & FOLLOW ? -1 : 1
+    # }
     return headings
 end
 
