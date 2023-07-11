@@ -94,3 +94,4 @@ graph TD;
 * [手もとでGFMファイルをHTMLファイルに変換する簡単なRubyスクリプトgfm2html.rb](https://gist.github.com/akkijp/16ab46d42e86f0034efe)
 * [部隊の単位](https://ja.wikipedia.org/wiki/軍隊の編制#部隊の単位)
 * [放射線による健康影響等に関する統一的な基礎資料#3](https://j-valve.or.jp/environment/env-info/c140124-1.html)
+* [サジー](https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%B8%E3%83%BC)
