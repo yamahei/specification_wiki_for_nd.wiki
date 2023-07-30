@@ -96,3 +96,4 @@ graph TD;
 * [放射線による健康影響等に関する統一的な基礎資料#3](https://j-valve.or.jp/environment/env-info/c140124-1.html)
 * [サジー](https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%B8%E3%83%BC)
 * [イギリスの人名 The English Names](https://www.efendi.jp/rq/script/languages/ancient/names/english_names.html)
+* [アラブ人名辞典-男性の名前](https://alarabiyah.sakura.ne.jp/words/name/arabicname-male/)
